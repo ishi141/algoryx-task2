@@ -174,5 +174,3 @@ https://github.com/ishi141/algoryx-task2
 **Ishika Choubey**
 
 ---
-
-Built with **React**, **Vite**, **Tailwind CSS**, and **Framer Motion**.

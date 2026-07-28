@@ -26,7 +26,7 @@ export default function Services({ darkMode }) {
     },
     {
       icon: <BarChart3 className="w-6 h-6 text-blue-500" />,
-      title: "DData Engineering & Business Intelligence",
+      title: "Data Engineering & Business Intelligence",
       description: "Transform business data into actionable insights with modern data pipelines and analytics platforms."
     },
     {

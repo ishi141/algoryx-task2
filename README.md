@@ -147,19 +147,9 @@ During the development of this project, I gained practical experience in:
 
 ---
 
-# Screenshots
-
-```
-screenshots/
-├── home-light.png 
-└── home-dark.png
-```
-
----
-
 # Live Demo
 
-https://algoryx-task2-gvxdypn8l-ishika-choubey.vercel.app/
+https://algoryx-task2.vercel.app/
 
 ---
 
